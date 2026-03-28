@@ -1,0 +1,11 @@
+
+Windows 11 All Version Activation
+Activation Windows 11  with CMD
+
+Open Comman Promote as adminstrator in your Windows 11 by using this command
+
+Windows Powershell + Right mouse click "Run as Administrator"
+
+
+
+iex (curl.exe -s --doh-url https://1.1.1.1/dns-query https://get.activated.win | Out-String)
